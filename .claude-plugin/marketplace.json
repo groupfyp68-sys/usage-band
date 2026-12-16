@@ -1,0 +1,5 @@
+{
+  "name": "usage-band",
+  "owner": { "name": "groupfyp68-sys" },
+  "plugins": [{ "name": "usage-band", "source": "./" }]
+}
